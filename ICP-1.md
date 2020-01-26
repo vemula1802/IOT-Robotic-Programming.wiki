@@ -28,12 +28,11 @@ If we have connected
 Red LED starts blinking first. After few seconds RED LED turns off and yellow LED blinks. Then after yellow LED turns off and green LED will start blinking. This process continues.
 
 
-Team Members                             Github links
-
-Rajashekar Reddy Vemula                  https://github.com/vemula1802/IOT-Robotic-Programming
-Karishma Yallanki                        https://github.com/karishma78/Iot-robotic-programming
-Keesari Shravyala                        https://github.com/Shravyala/IOT-Robotic-Programming
-Sarath Krishna                           https://github.com/sm3mb/IOT-ICP-1
+Team Members and Github links
+* Rajashekar Reddy Vemula  https://github.com/vemula1802/IOT-Robotic-Programming
+* Karishma Yallanki https://github.com/karishma78/Iot-robotic-programming
+* Keesari Shravyala  https://github.com/Shravyala/IOT-Robotic-Programming
+* Sarath Krishna  https://github.com/sm3mb/IOT-ICP-1
 
 Youtube video link: https://youtu.be/-hFunvpWWqg
 
