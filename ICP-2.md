@@ -14,7 +14,7 @@
 •Connecting wires
 
 ### Pre-requisites
-• Need to have a Thinkspeak account and a channel for monitoring BPM.
+• We need to have a Thinkspeak account and a channel for monitoring BPM.
 • Active wifi network
 
 ### Circuit Diagram
