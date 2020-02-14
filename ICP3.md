@@ -82,7 +82,7 @@ For Dust sensor also only 3 pins are used.
 * Yellow wired pin is connected to A8 pin of Arduino board using connecting wires from breadboard.
 This Dust Sensor gives a good indication of the air quality in an environment by measuring the dust concentration.
 
-Buzzer Connection: Buzzer is connected to any of the two pins of Arduino for detecting the extreme values of measurements.
+### Buzzer Connection: Buzzer is connected to any of the two pins of Arduino for detecting the extreme values of measurements.
 
 ### ESP8266_Wifi Module Connection:
 
