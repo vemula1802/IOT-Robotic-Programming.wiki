@@ -57,5 +57,5 @@ Once the code is dumped into Arduino board, switch on the bluetooth module in an
 
 •	Sarath Krishna https://github.com/sm3mb/IOT
 
-### Video Link: https://youtu.be/OvvKLAnyaDw
+### Video Link: https://www.youtube.com/watch?v=N4DcMEHOqAU&feature=youtu.be
 
