@@ -1,6 +1,6 @@
-Android App Development using MIT App Inventor
+# Android App Development using MIT App Inventor
 In ICP-4, we have developed an android app using MIT App Inventor.
-Components/ Hardware Required:
+## Components/ Hardware Required:
 1.	Arduino UNO board
 2.	Bluetooth Module (DSD Tech HC-06)
 3.	LED
