@@ -57,4 +57,4 @@ Connecting wires
 [Rajashekar Reddy Vemula](https://github.com/vemula1802/IOT-Robotic-Programming)
 [Karishma Yallanki ](https://github.com/karishma78/Iot-robotic-programming)
 [Keesari Shravyala](https://github.com/Shravyala/IOT-Robotic-Programming)
-[Sarath Krishna}(https://github.com/sm3mb/IOT)
+[Sarath Krishna](https://github.com/sm3mb/IOT)
