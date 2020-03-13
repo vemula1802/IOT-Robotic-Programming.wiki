@@ -23,6 +23,8 @@ Now, draw the flow to control it and deploy it,now you can see how this flow wor
 Same as connect the temperature sensor and humidity sensor to the raspberry pi and give those pin configurations to the nodes in node red.now draw the flow as shown in the following image and deploy it, you can see the temperature and humidity output graph in node res dashboard.
 
 ## OUTPUT AND INPUT IMAGES:
+### Led blinking 
+https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ICP%207/Documentation/Screenshots/led_blink.PNG
 
 ## LIMITATIONS:
 
