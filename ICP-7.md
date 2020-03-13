@@ -1,4 +1,4 @@
-![Led blink](https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ICP%207/Documentation/Screenshots/led_blink.PNG)## INTRODUCTION:
+## INTRODUCTION:
 
 In this assignment we are going to do the basic experiments like controlling led and controlling temperature and humidity sensor with node red using raspberry pi nodes.
 
@@ -23,8 +23,14 @@ Now, draw the flow to control it and deploy it,now you can see how this flow wor
 Same as connect the temperature sensor and humidity sensor to the raspberry pi and give those pin configurations to the nodes in node red.now draw the flow as shown in the following image and deploy it, you can see the temperature and humidity output graph in node res dashboard.
 
 ## OUTPUT AND INPUT IMAGES:
-### Led blinking 
-https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ICP%207/Documentation/Screenshots/led_blink.PNG
+### Led Blink
+![Led Blink](https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ICP%207/Documentation/Screenshots/led_blink.PNG)
+
+### Traffic Signal 
+![Traffic Signal](https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ICP%207/Documentation/Screenshots/traffic_signal.PNG)
+
+### Tweet 
+![tweet](https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ICP%207/Documentation/Screenshots/tweet.PNG)
 
 ## LIMITATIONS:
 
