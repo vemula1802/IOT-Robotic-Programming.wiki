@@ -1,4 +1,4 @@
-## INTRODUCTION:
+![Led blink](https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ICP%207/Documentation/Screenshots/led_blink.PNG)## INTRODUCTION:
 
 In this assignment we are going to do the basic experiments like controlling led and controlling temperature and humidity sensor with node red using raspberry pi nodes.
 
