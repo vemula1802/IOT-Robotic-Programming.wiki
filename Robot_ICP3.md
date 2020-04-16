@@ -1,4 +1,6 @@
-This tutorial is about Eleego car robot,which works with eleego UNO and other sensors, so in this tutorial we will discuss about setting up eleego robot.
+# ASSEMBLING A ROBOT CAR AND FIRST PROGRAM
+
+This tutorial is about Eleego car robot,which works with eleego UNO and other sensors, so during this tutorial we are going to discuss about putting in eleego robot.
 
 **INTRODUCTION:**
 
@@ -13,19 +15,19 @@ Rechargeable LiPo Batteries (a charger is included in the kit)
 No soldering or special tools required
 Combine that with an excellent set of instructions and some pre written Arduino code and you have a kit that is perfect for Arduino experimenters of all ages and skill levels.
 
-**CONTENT IN THE BOX**
+##**CONTENT IN THE BOX**
 
 The following is the first of a three-part article.
 
 Introduction
 A rite of passage for most Arduino experimenters is putting together a small robot car.  It’s a great project that will teach you a lot of useful skills while also impressing your friends.
 
+A number of robot car bases are available for just such a project. These inexpensive bases are generally product of acrylic and are available complete with a collection of small DC motors. If you’ve been following the DroneBot Workshop website or YouTube channel then you’ve seen me use some of those before. they're a wonderful way for a seasoned experimenter to place together atiny low robot car with no need to fret about the mechanical parts.
 
-A number of robot car bases are available for just such a project. These inexpensive bases are generally made of acrylic and come complete with a set of small DC motors. If you’ve been following the DroneBot Workshop website or YouTube channel then you’ve seen me use a few of these before.  They are an excellent way for a seasoned experimenter to put together a small robot car without needing to worry about the mechanical parts.
+But for a beginner a robot car can still seem to be a frightening project to undertake. While the robot base can make it a small amount simpler you continue to have to manage mounting the parts (which may involve some drilling), wiring everything up (and that would require soldering) and eventually programming your creation to try to to something amazing.
 
-But for a beginner a robot car can still seem to be a daunting project to undertake. While the robot base can make it a bit simpler you still need to contend with mounting the parts (which may involve some drilling), wiring everything up (and that could require soldering) and finally programming your creation to do something amazing.
 
-Elegoo Arduino Smart Robot Car
+### Elegoo Arduino Smart Robot Car
 
 There is another solution – build a kit.  This has the advantage of having all of the components in one place and, assuming the kit is of reasonable quality, being reasonably assured that your efforts will be rewarded with a working robot car.
 
@@ -60,7 +62,7 @@ L298N Motor Controller
 SG90 Servo Motor
 HCSR04 Ultrasonic Distance Sensor
 Bluetooth Module
-18650 LiPo Batteries (2)
+18650 LiPo Batteries 
 Battery Holder
 Battery Charger
 Connection Cables (4)
