@@ -16,6 +16,9 @@ In this ICP we have the below tasks.
 2. Raspberry pi
 3. MIT app inventor software
 
+###Issues:
+We had a connectivity issue for the Bluetooth module which we got in Robot Car setup. So we have done only one protoytpe.
+
 ### Steps followed:
 1. First, we've got that full setup eleego robot with us now, we've got seen how that works with ultrasonic sensor and line sensor and during this icp we are gonna create an android app using MIT app inventor and that we are visiting control our robot with the assistance of this app.
 2. Create an MIT app inventor account and begin off a project in it then first we've got to feature a listing picker as we are visiting connect the robot to app with bluetooth module so,we need a listing picker so as to attach the robot with the bluetooth module,here list picker helps us to pick out a bluetooth id from the amount of bluetooths that available.
