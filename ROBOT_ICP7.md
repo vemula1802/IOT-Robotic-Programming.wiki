@@ -18,6 +18,12 @@ Task is done for the ICP: In this ICP we have done the object detection using ra
 3. Downloaded the image learning models from internet.
 4. Made changes into the code to start image processing and displaying the type of image being captured on picamera.
 
+###SCreenshots:
+
+![screenshot1](https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ROBOT_ICP7/Documentation/Screenshot%20(100).png?raw=true)
+
+
+![screenshot2](https://github.com/vemula1802/IOT-Robotic-Programming/blob/master/ROBOT_ICP7/Documentation/Screenshot%20(104).png?raw=true)
 
 ### References:
 1. https://www.tensorflow.org/install/pip
