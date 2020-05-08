@@ -19,14 +19,15 @@ we have also connected this system to eleego robot,when the distance measured is
 
 
 You can find the images related to implementation and results can be seen at below URL.
-![Images](https://github.com/vemula1802/IOT-Robotic-Programming/tree/master/LAB2/documentation)   
+
+[Images](https://github.com/vemula1802/IOT-Robotic-Programming/tree/master/LAB2/documentation) 
 
      
 
-###LIMITATIONS:
+### LIMITATIONS:
 the limitation that we have faced while doing this,we were planned to connect the arduino to MIT app with the help of wifi module.but we could not do it until the last moment so we carried our project with the help of bluetooth module.
 
-###CONCLUSION:
+### CONCLUSION:
 this lab is so helpful to learn various things in IOT field we are able to learn how to design MIT app to visualize the sensor data and we are able to control the eleego robot car using that data too. Even though we have faced some problems,we were able complete the lab,The main thing is we learned how to visualize it depending on the dynamic data,overall the lab is very helpful
 
 Team members: Github Links
